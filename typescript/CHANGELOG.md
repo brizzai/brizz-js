@@ -1,5 +1,14 @@
 # @brizz/sdk
 
+## 0.2.6
+
+### Patch Changes
+
+- MCP settings now live under one `mcp` option: `mcp.sessionTracking` and the new
+  `mcp.injectTraceContext` (env `BRIZZ_MCP_INJECT_TRACE_CONTEXT`). Set `injectTraceContext` to
+  `false` to stop MCP clients from adding `traceparent` to outgoing requests; it is on by default.
+  The top-level `mcpSessionTracking` option still works.
+
 ## 0.2.5
 
 ### Patch Changes
