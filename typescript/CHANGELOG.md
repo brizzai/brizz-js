@@ -1,5 +1,13 @@
 # @brizz/sdk
 
+## 0.2.5
+
+### Patch Changes
+
+- Trace MCP servers and clients built on v2 of the MCP TypeScript SDK
+  (`@modelcontextprotocol/server`, `@modelcontextprotocol/client`). No extra packages are needed; in
+  bundled apps pass the package as `instrumentModules.mcp.serverModule` or `clientModule`.
+
 ## 0.2.4
 
 ### Patch Changes
