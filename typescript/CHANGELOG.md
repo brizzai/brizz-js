@@ -1,5 +1,12 @@
 # @brizz/sdk
 
+## 0.2.7
+
+### Patch Changes
+
+- MCP tool calls record the client that made them, such as its `User-Agent` and declared name and
+  version.
+
 ## 0.2.6
 
 ### Patch Changes
