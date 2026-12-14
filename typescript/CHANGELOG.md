@@ -1,5 +1,12 @@
 # @brizz/sdk
 
+## 0.2.8
+
+### Patch Changes
+
+- Streamed (`streamText`) AI SDK 6 model calls with more than one reasoning block record where each
+  block starts and ends, so each block shows as its own step of the answer.
+
 ## 0.2.7
 
 ### Patch Changes
