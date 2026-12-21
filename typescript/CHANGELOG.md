@@ -1,5 +1,12 @@
 # @brizz/sdk
 
+## 0.2.9
+
+### Patch Changes
+
+- AI SDK tools whose `needsApproval` is a function now show as waiting for approval only on the
+  calls that actually wait.
+
 ## 0.2.8
 
 ### Patch Changes
