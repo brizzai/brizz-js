@@ -1,5 +1,18 @@
 # @brizz/sdk
 
+## 0.2.10
+
+### Patch Changes
+
+- `masking.maskingKey` (env `BRIZZ_MASKING_KEY`) shows masked values as short hashes, so you can
+  tell them apart.
+- More precise PII masking of card numbers, keys, tokens and connection strings, also inside
+  nested values.
+- A masking rule without `patterns` masks the whole value.
+- Event bodies are masked by default; set `maskBody: false` to turn it off.
+- Spans and events that can't be sent are logged.
+- Large batches of spans are sent in several requests.
+
 ## 0.2.9
 
 ### Patch Changes
