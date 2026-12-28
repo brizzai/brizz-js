@@ -1,5 +1,14 @@
 # @brizz/sdk
 
+## 0.2.11
+
+### Patch Changes
+
+- MCP servers can offer an opt-in feedback tool, `report_feedback`, that the calling agent uses to
+  report a tool that returned wrong or missing data, a request no tool could handle, or a tool that
+  worked well. Turn it on with `mcp: { feedback: true }`. While it is on, the server's instructions
+  end with one line about the tool, without changing your own instructions.
+
 ## 0.2.10
 
 ### Patch Changes
